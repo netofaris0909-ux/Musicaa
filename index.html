@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <title>Super Music App</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <div id="app">
+
+    <!-- Sidebar -->
+
+    <aside id="sidebar" class="expanded">
+
+      <button id="toggleSidebar">&#9776;</button>
+
+      <nav>
+
+        <a href="#" class="active">Home</a>
+
+        <a href="#">Biblioteca</a>
+
+        <a href="#">Playlists</a>
+
+        <a href="#">Perfil</a>
+
+        <a href="#">Configurações</a>
+
+      </nav>
+
+    </aside>
+
+    <!-- Main -->
+
+    <main>
+
+      <header>
+
+        <input type="text" id="searchInput" placeholder="Buscar músicas, artistas, álbuns...">
+
+        <button id="themeToggle">🌙</button>
+
+        <button id="loginBtn">Entrar</button>
+
+      </header>
+
+      <section id="playerSection">
+
+        <div id="player">
+
+          <img id="albumCover" src="covers/aurora.jpg" alt="Capa do álbum">
+
+          <div>
+
+            <h2 id="songTitle">Dreams</h2>
+
+            <p id="songArtist">Aurora</p>
+
+          </div>
+
+          <audio id="audio" src="musics/song1.mp3"></audio>
+
+          <div id="controls">
+
+            <button id="prevBtn">⏮️</button>
+
+            <button id="playPauseBtn">▶️</button>
+
+            <button id="nextBtn">⏭️</button>
+
+            <button id="shuffleBtn">🔀</button>
+
+            <button id="repeatBtn">🔁</button>
+
+          </div>
+
+          <div id="progressBar">
+
+            <span id="currentTime">0:00</span>
+
+            <input type="range" id="seekBar" min="0" max="100" value="0">
+
+            <span id="duration">3:21</span>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <section id="library">
+
+        <h3>Biblioteca de Músicas</h3>
+
+        <div id="songList"></div>
+
+      </section>
+
+      <section id="notifications"></section>
+
+    </main>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
+<!-- partial -->
+  <script  src="./script.js"></script>
+
+</body>
+</html>
